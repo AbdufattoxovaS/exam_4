@@ -1,0 +1,36 @@
+5-savol
+
+Future asinxron vazifaning natijasini saqlash uchun ishlatiladi. Lekin natijani olish uchun
+ get() metodini chaqirish kere bo‘ladi. Agar natija hali tayyor bomasa,
+ thread kutish holatiga o‘tadi va bloklanadi.
+
+CompletableFuture esa Future'ning kengaytirilgan versiyasi hisoblanadi. U natija tayyor bo‘lganda
+ avtomatik ravishda ma'lum amallarni bajarish imkonini beradi. Shu sababli asinxron jarayonlarni
+  boshqarish osonroq bo‘ladi va ko‘p hollarda threadni bekorga kutishga majbur qilmaydi.
+
+ Future faqat natijani olish uchun xizmat qisa,
+CompletableFuture natijani qayta ishlash va asinxron vazifalarni zanjirli
+ tarzda boshqarish imkoniyatiniyam beradi.
+
+
+ 6-savol
+
+Thread Pool — bu oldindan tayyorlab qo‘yilgan threadlar to‘plami. Uning maqsadi har bir vazifa
+uchun yangi thread yaratmasdan, mavjud threadlardan foydalanish.
+Agar Thread Pool ishlatilmasa, har bir vazifa uchun yangi thread ochiladi va bu xotirani ko‘proq sarfliydi.
+Thread Poolda esa bo‘sh turgan thread vazifani olib bajaradi, ishini tugatib yana keyingi vazifani kutadi.
+Shunichun Thread Pool dastur tezroq ishlashiga va xotirani tejashga yordam beradi.
+
+
+7-savol
+
+Thread-Safe Collectionlar — bu kop threadla bir vaqtning o‘zida ishlagandayam ma'lumotlarni
+ buzilib ketishiga yo‘l qo‘ymiydigan collectionlardir.
+
+Oddiy ArrayList, HashMap va HashSet o‘zi thread-safe mas. Ularni ko‘p oqimli muhitda ishlatish uchun
+Collections.synchronizedList(), Collections.synchronizedMap() yoki Collections.synchronizedSet()
+yordamida o‘rab ishlatish mumkin.
+
+Java'da thread-safe collectionlarga misol sifatida ConcurrentHashMap.
+ConcurrentHashMap bir nechta threadlarga bir vaqtning o‘zida ma'lumot o‘qish va yozish imkonini beradi,
+shuning uchun u eng ko‘p ishlatiladigan thread-safe collectionlardan biridir.
